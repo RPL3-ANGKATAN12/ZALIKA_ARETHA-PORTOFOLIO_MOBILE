@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@layer base {
+  /* Font profesional */
+  @import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap');
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Inter', sans-serif;
+    @apply bg-black text-gray-200;
+  }
+}
+
+@layer components {
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-center mb-12;
+    background: linear-gradient(135deg, #fff 0%, #dc2626 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+  .card {
+    @apply bg-[#111111] rounded-xl border border-red-900/30 shadow-xl transition-all duration-300 hover:shadow-red-900/20 hover:border-red-700;
+  }
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-r from-red-700 to-red-600 text-white rounded-lg font-semibold shadow-md hover:shadow-lg hover:from-red-800 hover:to-red-700 transition-all;
+  }
+  .btn-outline {
+    @apply px-6 py-3 border border-red-600 text-red-500 rounded-lg font-semibold hover:bg-red-950 hover:text-red-400 transition-all;
+  }
+}
